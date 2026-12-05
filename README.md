@@ -3,7 +3,7 @@
 
 
 <h1 align="center">
-  Dynamic LeJEPA: Maximum Entropy Representations for Sequential Prediction and Latent Planning
+  Dynamic LeJEPA: Where Should Physics Go in Latent World Models?
 </h1>
 
 <p align="center">
