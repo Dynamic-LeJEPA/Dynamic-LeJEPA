@@ -41,7 +41,11 @@ For Phase 3 Code For Expand after update the paper With VAE Model as a compariso
 
 Data and Saved Training Files : https://www.kaggle.com/datasets/babydriver1233/mimicgen-nvidia-dataset
 
-https://www.kaggle.com/datasets/babydriver1233/mimicgen-nvidia-dataset-saved-files-15epo            
+https://www.kaggle.com/datasets/babydriver1233/mimicgen-nvidia-dataset-saved-files-15epo        
+
+Closed Loop : https://www.kaggle.com/code/babydriver1233/dynamic-lejepa-closed-loop-test-seeds-0-2
+
+Regularizer and task : https://www.kaggle.com/code/babydriver1233/dynamic-lejepa-regularizer-ablation
        
 
 
