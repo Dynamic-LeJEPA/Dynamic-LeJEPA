@@ -1,0 +1,27 @@
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Regularizer / condition} & $d_{\text{eff}}$ & scale & pred.\ $R^2$ \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{(A) Factorial, threading, no physics, 10 seeds. Terms added to v1: C = covariance penalty,}}\\
+\multicolumn{4}{@{}l}{\emph{P = stronger correlation term (more pairs and higher weight), J = higher projection weight}}\\
+v1 (none) & 0.0299 $\pm$ 0.0024 & 1.001 & 0.965 \\
+J & 0.0239 $\pm$ 0.0022 & 0.996 & 0.955 \\
+P & 0.1439 $\pm$ 0.0020 & 0.985 & 0.884 \\
+P + J & 0.1164 $\pm$ 0.0023 & 0.982 & 0.874 \\
+C & 0.1549 $\pm$ 0.0039 & 0.953 & 0.884 \\
+C + J & 0.1194 $\pm$ 0.0019 & 0.942 & 0.879 \\
+C + P & 0.2207 $\pm$ 0.0041 & 0.954 & 0.787 \\
+C + P + J (SIGReg+) & 0.1846 $\pm$ 0.0042 & 0.946 & 0.784 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{(B) Sliced Epps--Pulley SIGReg, threading, no physics, 3 seeds, by weight}}\\
+0.02 & 0.0579 $\pm$ 0.0016 & 0.919 & 0.989 \\
+0.1 & 0.0894 $\pm$ 0.0006 & 0.915 & 0.934 \\
+0.5 & 0.1104 $\pm$ 0.0039 & 0.927 & 0.801 \\
+2.0 & 0.1153 $\pm$ 0.0043 & 0.931 & 0.713 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{(C) Second task, three-piece assembly, SIGReg+, 10 seeds}}\\
+No physics & 0.1903 $\pm$ 0.0033 & 0.949 & 0.767 \\
+Decoder physics & 0.1736 $\pm$ 0.0028 & 0.949 & 0.886 \\
+Encoder physics & 0.1437 $\pm$ 0.0016 & 0.940 & 0.964 \\
+\bottomrule
+\end{tabular}
