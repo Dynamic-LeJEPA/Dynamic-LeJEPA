@@ -96,7 +96,7 @@ def main():
             with open(os.path.join(args.out, "ablation_results.json"),
                       "w") as f:
                 json.dump({m: [{"seed": r["seed"], **r["final_metrics"]}
-                               for r in runs}
+                               for r in runs]
                            for m, runs in results.items()}, f, indent=2)
 
     # ---------- paired Wilcoxon + Holm on covariance d_eff ----------
