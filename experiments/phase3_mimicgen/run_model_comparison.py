@@ -453,4 +453,17 @@ def main():
                                      "prediction.r2_neural")[:2],
                       "mu_d_eff": _ms(a["runs"][m],
                                       "vae_stats.mu_d_eff")[:2],
-                      "signal_fraction": _ms
+                      "signal_fraction": _ms(a["runs"][m],
+                                       "vae_stats.signal_fraction")[:2]}
+                  for m in a["modes"]}}
+        for a in arms},
+        "scorecard": score,
+        "rule_replicated_in": f"{n_ok}/{len(score)} arms"}
+    os.makedirs(os.path.dirname(args.out_json) or ".", exist_ok=True)
+    with open(args.out_json, "w") as f:
+        json.dump(out, f, indent=2, default=float)
+    print(f"Saved verdict: {args.out_json}")
+
+
+if __name__ == "__main__":
+    main()
