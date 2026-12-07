@@ -46,6 +46,8 @@ https://www.kaggle.com/datasets/babydriver1233/mimicgen-nvidia-dataset-saved-fil
 Closed Loop : https://www.kaggle.com/code/babydriver1233/dynamic-lejepa-closed-loop-test-seeds-0-2
 
 Regularizer and task : https://www.kaggle.com/code/babydriver1233/dynamic-lejepa-regularizer-ablation
+
+Linear-encoder test of Theorem 4.4 (real MimicGen proprio data) : https://www.kaggle.com/code/babydriver1233/linear-encoder-test-of-theorem-4-4
        
 
 
