@@ -1,0 +1,51 @@
+script written
+transitions=200000 demos=1025 whitened dim D=30 action dim=14
+split 0: none:relF=0.000,r=1.000,deff=23.97/23.97 decoder:relF=0.000,r=1.000,deff=23.97/23.97 encoder:relF=0.000,r=1.000,deff=19.94/19.94 dec-vs-none=0.000 enc-vs-none=0.249 (pred 0.249)
+split 1: none:relF=0.000,r=1.000,deff=23.94/23.94 decoder:relF=0.000,r=1.000,deff=23.94/23.94 encoder:relF=0.000,r=1.000,deff=19.95/19.95 dec-vs-none=0.000 enc-vs-none=0.249 (pred 0.249)
+split 2: none:relF=0.000,r=1.000,deff=24.04/24.04 decoder:relF=0.000,r=1.000,deff=24.04/24.04 encoder:relF=0.000,r=1.000,deff=20.04/20.04 dec-vs-none=0.000 enc-vs-none=0.248 (pred 0.248)
+split 3: none:relF=0.000,r=1.000,deff=23.91/23.91 decoder:relF=0.000,r=1.000,deff=23.91/23.91 encoder:relF=0.000,r=1.000,deff=19.88/19.88 dec-vs-none=0.000 enc-vs-none=0.249 (pred 0.249)
+split 4: none:relF=0.000,r=1.000,deff=24.03/24.03 decoder:relF=0.000,r=1.000,deff=24.03/24.03 encoder:relF=0.000,r=1.000,deff=20.02/20.02 dec-vs-none=0.000 enc-vs-none=0.249 (pred 0.249)
+split 5: none:relF=0.000,r=1.000,deff=23.83/23.83 decoder:relF=0.000,r=1.000,deff=23.83/23.83 encoder:relF=0.000,r=1.000,deff=19.81/19.81 dec-vs-none=0.000 enc-vs-none=0.251 (pred 0.251)
+split 6: none:relF=0.000,r=1.000,deff=23.99/23.99 decoder:relF=0.000,r=1.000,deff=23.99/23.99 encoder:relF=0.000,r=1.000,deff=20.00/20.00 dec-vs-none=0.000 enc-vs-none=0.248 (pred 0.248)
+split 7: none:relF=0.000,r=1.000,deff=23.78/23.78 decoder:relF=0.000,r=1.000,deff=23.78/23.78 encoder:relF=0.000,r=1.000,deff=19.76/19.76 dec-vs-none=0.000 enc-vs-none=0.251 (pred 0.251)
+split 8: none:relF=0.000,r=1.000,deff=24.03/24.03 decoder:relF=0.000,r=1.000,deff=24.03/24.03 encoder:relF=0.000,r=1.000,deff=20.04/20.04 dec-vs-none=0.000 enc-vs-none=0.248 (pred 0.248)
+split 9: none:relF=0.000,r=1.000,deff=23.95/23.95 decoder:relF=0.000,r=1.000,deff=23.95/23.95 encoder:relF=0.000,r=1.000,deff=19.94/19.94 dec-vs-none=0.000 enc-vs-none=0.249 (pred 0.249)
+
+=== SUMMARY (mean ± sd over splits) ===
+none_rel_fro                 0.0000 ± 0.0000
+none_logeig_r                1.0000 ± 0.0000
+none_d_eff                   23.9456 ± 0.0882
+none_d_eff_pred              23.9456 ± 0.0882
+none_cond                    6.4934 ± 0.1430
+none_cond_pred               6.4934 ± 0.1430
+decoder_rel_fro              0.0000 ± 0.0000
+decoder_logeig_r             1.0000 ± 0.0000
+decoder_d_eff                23.9456 ± 0.0882
+decoder_d_eff_pred           23.9456 ± 0.0882
+decoder_cond                 6.4934 ± 0.1430
+decoder_cond_pred            6.4934 ± 0.1430
+encoder_rel_fro              0.0000 ± 0.0000
+encoder_logeig_r             1.0000 ± 0.0000
+encoder_d_eff                19.9364 ± 0.0965
+encoder_d_eff_pred           19.9364 ± 0.0965
+encoder_cond                 13.2958 ± 0.3042
+encoder_cond_pred            13.2959 ± 0.3042
+xsplit_none                  0.0344 ± 0.0140
+xsplit_encoder               0.0371 ± 0.0150
+dec_vs_none_rel              0.0000 ± 0.0000
+enc_vs_none_rel              0.2491 ± 0.0013
+pred_enc_vs_none_rel         0.2491 ± 0.0013
+q_cond                       1138.2552 ± 29.6656
+q_heldout_relerr             0.1005 ± 0.0310
+done in 688s -> /kaggle/working/lin/linear_encoder_results.json
+{
+ "D": 30,
+ "n": 200000,
+ "rows": [
+  {
+   "split": 0,
+   "nu": 0.004480469734691854,
+   "beta": 0.008960939469383708,
+   "q_cond": 1126.3845765681058,
+   "q_heldout_relerr": 0.0761579985671802,
+   "

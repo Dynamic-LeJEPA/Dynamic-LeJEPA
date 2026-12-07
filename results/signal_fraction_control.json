@@ -1,0 +1,30 @@
+[
+ {
+  "case": "healthy: mu ~ N(0,I) full rank, sigma^2=0.1",
+  "design_signal_fraction": 0.9003387093544006,
+  "signal_fraction": 0.9002791733338776,
+  "mu_d_eff": 0.9875405344821039,
+  "kl_mean": 1.152971195200317
+ },
+ {
+  "case": "intermediate: Var(mu)=0.25, sigma^2=0.75",
+  "design_signal_fraction": 0.2501866817474365,
+  "signal_fraction": 0.2501251930180638,
+  "mu_d_eff": 0.9875405348814923,
+  "kl_mean": 0.14395977641239932
+ },
+ {
+  "case": "collapse under noise floor: Var(mu)~0, sigma^2=1",
+  "design_signal_fraction": 0.00040023811743594706,
+  "signal_fraction": 0.0004001580395308825,
+  "mu_d_eff": 0.9875405351950824,
+  "kl_mean": 0.00020018997257245479
+ },
+ {
+  "case": "rank-1 collapse of the signal: Var(mu)=1 but one direction, sigma^2=0.1",
+  "design_signal_fraction": 0.9075678586959839,
+  "signal_fraction": 0.9075510512562898,
+  "mu_d_eff": 0.015937194694699407,
+  "kl_mean": 1.192136361697763
+ }
+]
