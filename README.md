@@ -190,7 +190,7 @@ Mohsen Mostafa - mohsen.mostafa.ai@outlook.com
 
 If you use Dynamic LeJEPA in your research, please cite:
 
-     @article{mostafa2025dynamic,
+     @article{mostafa2026dynamic,
        title={Dynamic LeJEPA: Where Should Physics Goin Latent World Models?},
        author={Mostafa, Mohsen},
        journal={alphaxiv preprint},
